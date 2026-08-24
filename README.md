@@ -138,5 +138,5 @@ This project was created as a **Data Analytics / Business Intelligence portfolio
 The dashboard provides a clear overview of **sales trends, product performance, pricing, order quantities, and time-based analysis**, helping users make data-driven business decisions.
 
 
-⭐ **If you found this project useful, feel free to star the repository!**
+
 
